@@ -15,3 +15,7 @@ resource "aws_s3_bucket" "demo" {
   bucket = "wilson-demo-bucket-12345"
 }
 
+provider "aws" {
+  region = "moon-west-1"
+}
+
